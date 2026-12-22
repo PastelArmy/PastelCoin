@@ -1,0 +1,75 @@
+:root {
+    --nata: #fff8e7;
+    --creme: #ffe9a8;
+    --caramelo: #b8651e;
+    --azulejo: #1f4e8c;
+    --texto: #2b2118;
+    --suave: #6b5a48;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    color: var(--texto);
+    background: var(--nata);
+}
+a { color: var(--azulejo); }
+a:hover { text-decoration: none; }
+
+.lang { text-align: right; padding: .75rem 1rem 0; font-size: .9rem; }
+.lang a { text-decoration: none; margin-left: .5rem; }
+.lang a[aria-current] { font-weight: 700; text-decoration: underline; }
+
+header { text-align: center; padding: 1rem 1rem 2rem; }
+header img { width: 140px; height: 140px; }
+header h1 { margin: .5rem 0 0; font-size: clamp(1.8rem, 5vw, 2.6rem); }
+.slogan { margin: .25rem 0 0; color: var(--caramelo); font-weight: 700; font-size: 1.1rem; }
+
+main { max-width: 780px; margin: 0 auto; padding: 0 1rem 3rem; }
+section { margin: 0 0 2.5rem; }
+h2 { border-bottom: 3px solid var(--creme); padding-bottom: .25rem; }
+
+.aviso {
+    background: #fff;
+    border-left: 5px solid var(--azulejo);
+    padding: 1rem 1.25rem;
+    border-radius: 6px;
+}
+.aviso strong { color: var(--azulejo); }
+
+table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 6px; overflow: hidden; }
+th, td { text-align: left; padding: .55rem .75rem; border-bottom: 1px solid #f0e4c8; vertical-align: top; }
+th { width: 38%; color: var(--suave); font-weight: 600; }
+
+code, .addr {
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: .85em;
+    word-break: break-all;
+}
+
+ol.roadmap { padding-left: 1.25rem; }
+ol.roadmap li { margin-bottom: .5rem; }
+.done { color: #2e7d32; font-weight: 700; }
+
+.botao {
+    display: inline-block;
+    background: var(--azulejo);
+    color: #fff;
+    text-decoration: none;
+    padding: .6rem 1.1rem;
+    border-radius: 999px;
+    font-weight: 600;
+    margin: .25rem .5rem .25rem 0;
+}
+.botao.sec { background: #fff; color: var(--azulejo); border: 2px solid var(--azulejo); }
+
+footer {
+    text-align: center;
+    padding: 1.5rem 1rem;
+    background: var(--creme);
+    font-size: .9rem;
+    color: var(--suave);
+}
+footer p { margin: .25rem 0; }
