@@ -105,7 +105,7 @@ dd{margin:0}
 
 /* roadmap */
 .road{background:var(--blue);color:var(--white)}
-.road ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.road ol{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
 .road li{background:var(--white);color:var(--brown);padding:20px 18px 24px;border-radius:4px;font-size:16px}
 .road li.done{background:var(--custard)}
 .road .when{font:400 27px/1.1 Caprasimo,Georgia,serif;color:var(--blue);margin-bottom:12px}
@@ -175,14 +175,14 @@ footer small{display:block;font-size:14.5px;margin-top:18px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 @media print{
-  @page{margin:17mm}
-  body{background:#fff;font-size:10.3pt}
+  @page{margin:15mm 16mm}
+  body{background:#fff;font-size:10pt}
   .paper nav,.noprint{display:none}
   .paper header{background:none;color:var(--blue);padding:0 0 10px}
   .paper .strip{height:44px;background-size:44px;background-position:50% 22px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
   .paper header .in,.paper main{max-width:none}
   .paper main{padding:24px 0 0}
-  .paper section{margin-bottom:24px}
+  .paper section{margin-bottom:18px}
   .paper h2{break-after:avoid;font-size:17pt}
   .paper table,.paper .aviso,.paper li{break-inside:avoid}
   .paper .aviso{background:none;border:1.5px solid var(--blue)}

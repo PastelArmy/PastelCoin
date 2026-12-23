@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Whitepaper da PastelCoin ($NATA) v2.1</title>
-<meta name="description" content="O que é o $NATA, como está pensado o Passe NATA, o token, o roadmap e os riscos.">
+<title>Whitepaper da PastelCoin ($NATA) v3.0</title>
+<meta name="description" content="O que é o $NATA, como está pensada a troca por um pastel de nata, o token, o roadmap e os riscos.">
 <link rel="canonical" href="https://pastelcoin.org/whitepaper_pt.html">
 <link rel="alternate" hreflang="en" href="https://pastelcoin.org/whitepaper_en.html">
 <link rel="alternate" hreflang="pt-PT" href="https://pastelcoin.org/whitepaper_pt.html">
@@ -13,42 +13,46 @@
 <link rel="stylesheet" href="style.css">
 <meta name="theme-color" content="#17429f">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Whitepaper da PastelCoin ($NATA) v2.1">
-<meta property="og:description" content="O que é o $NATA, como está pensado o Passe NATA, o token, o roadmap e os riscos.">
+<meta property="og:title" content="Whitepaper da PastelCoin ($NATA) v3.0">
+<meta property="og:description" content="O que é o $NATA, como está pensada a troca por um pastel de nata, o token, o roadmap e os riscos.">
 <meta property="og:url" content="https://pastelcoin.org/whitepaper_pt.html">
 <meta property="og:image" content="https://pastelcoin.org/share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 <body class="paper">
 <div class="top noprint"><nav aria-label="Principal"><a class="brand" href="index_pt.html"><img src="pastelcoin_logo_200.png" alt="" width="42" height="42">PastelCoin</a><a class="pdf" href="whitepaper_pastelcoin_pt.pdf">PDF</a><span class="lang" role="group" aria-label="Language / Idioma"><a href="whitepaper_en.html" lang="en" hreflang="en">EN</a><a href="whitepaper_pt.html" lang="pt-PT" hreflang="pt-PT" aria-current="page">PT-PT</a></span></nav></div>
-<header><div class="in"><h1>Whitepaper</h1><p>PastelCoin ($NATA), versão 2.1, dezembro de 2026. Substitui todas as versões anteriores.</p></div></header>
+<header><div class="in"><h1>Whitepaper</h1><p>PastelCoin ($NATA), versão 3.0, dezembro de 2026. Substitui todas as versões anteriores.</p></div></header>
 <div class="strip"></div>
 <main>
         <section>
             <h2>1. Em resumo</h2>
-            <p>A PastelCoin é um projeto cultural português. Quer ligar quem gosta de pastel de nata, em qualquer parte do mundo, às pastelarias que o fazem bem. O $NATA é o passe dessa comunidade: dá acesso a vouchers, prémios e experiências nas pastelarias parceiras.</p>
-            <p>A visão é ambiciosa: um <strong>movimento global</strong> à volta do pastel de nata, de Lisboa a Tóquio, onde ter $NATA dá acesso a uma rede de pastelarias em qualquer parte do mundo. Ainda não chegámos lá. Começamos por uma pastelaria e crescemos a partir daí.</p>
-            <p>Não é um investimento. Se o projeto vier a gerar rendimento, ele virá da marca, das parcerias e da comunidade, e não da especulação.</p>
+            <p><strong>A PastelCoin existe para que um dia se possa pagar um pastel de nata em NATA: primeiro numa pastelaria e depois em qualquer cidade onde haja uma.</strong></p>
+            <p>Em 2010, alguém trocou 10.000 bitcoins por duas pizzas. Uma moeda da internet comprou, pela primeira vez, uma coisa que se come. Nós queremos fazer o mesmo com o pastel de nata. Começamos com uma pastelaria, 50 pessoas e 50 pastéis. Se resultar, abrimos a segunda.</p>
+            <p>O sonho é entrar numa pastelaria em Lisboa, Paris ou Tóquio, entregar NATA e receber um pastel. O primeiro passo é a primeira pastelaria, e estamos à procura dela.</p>
+            <p>A PastelCoin é um projeto cultural português, não um investimento.</p>
         </section>
 
         <section>
             <h2>2. Ponto de situação</h2>
             <ul>
                 <li>O token foi criado a 25 de março de 2025 na BNB Smart Chain. O projeto esteve parado e foi retomado em dezembro de 2026.</li>
-                <li>99% da oferta (990.000.000 NATA) está na carteira do fundador, porque os tokens ainda não foram distribuídos, e o restante 1% saiu no processo de criação do token. A nossa proposta de distribuição está na secção 5.</li>
+                <li>Cerca de 99% da oferta está numa só carteira, a do fundador, porque os tokens ainda não foram distribuídos, e o restante 1% saiu no processo de criação do token. A nossa proposta de distribuição está na secção 5.</li>
                 <li><strong>Não existe liquidez nem pré-venda.</strong> Hoje o $NATA não se pode comprar nem vender.</li>
             </ul>
         </section>
 
         <section>
-            <h2>3. Visão: o Passe NATA</h2>
-            <p>Pagar um pastel de nata diretamente com uma criptomoeda volátil não é prático. O cliente precisa de uma carteira e de gas, e a pastelaria fica com um ativo cujo valor muda todos os dias. Por isso, o $NATA funciona como <strong>passe</strong>, e não como dinheiro:</p>
+            <h2>3. Como vai funcionar a troca</h2>
+            <p>O NATA é para gastar num pastel de nata. Os pastéis são combinados por <strong>fornadas</strong>: um número certo de pastéis, acordado com a pastelaria. A taxa, ou seja, quantos NATA custa um pastel, é anunciada no dia de cada fornada.</p>
             <ol>
-                <li>Quem tem pelo menos uma quantidade definida de $NATA liga a carteira ao site e assina uma mensagem, o que é gratuito e não gasta gas.</li>
-                <li>Recebe um voucher com código QR, válido para um pastel de nata numa pastelaria parceira.</li>
-                <li>A pastelaria aceita o voucher. No fim do mês, o projeto paga-lhe em euros os vouchers usados.</li>
+                <li>O cliente vê ao balcão quantos pastéis restam da fornada e qual é a taxa do dia.</li>
+                <li>Lê o código QR do balcão, que só tem o endereço da pastelaria, vê a quantia e confirma o envio na sua própria carteira.</li>
+                <li>A pastelaria vê que os NATA chegaram e serve o pastel.</li>
+                <li>A pastelaria pode dar esses NATA a outros clientes, por exemplo um pouco em cada visita.</li>
             </ol>
-            <p>A pastelaria não mexe em cripto, ganha clientes novos e tem uma história para contar. O projeto controla o custo com um limite mensal de vouchers. Quando houver volume suficiente, pode estudar-se o pagamento direto através de um processador de pagamentos licenciado.</p>
+            <p><strong>De que precisa o cliente:</strong> de uma aplicação de carteira, de NATA e de um pouco de BNB, porque a rede cobra uma taxa de uma fração de cêntimo por envio. Nunca liga a carteira a um site nem partilha a frase de recuperação. Um código QR que peça uma destas coisas não é nosso.</p>
+            <p><strong>Quem paga o pastel?</strong> Na primeira fornada, o projeto paga à pastelaria o preço normal, em euros. Depois, projeto e pastelaria dividem o custo. No fim, devem ser as pastelarias a oferecer o pastel para trazer clientes de volta, como um cartão de carimbos que funciona em várias casas. É isso que ainda temos de provar.</p>
+            <p><strong>A taxa não é uma promessa.</strong> É definida para cada fornada e pode mudar na seguinte. O NATA não tem um valor fixo, nem em euros nem em pastéis. O plano é entregar NATA só à medida que houver pastéis combinados para ele, e cada pastelaria define o seu limite diário.</p>
         </section>
 
         <section>
@@ -68,24 +72,25 @@
         <section>
             <h2>5. Distribuição proposta (ainda por decidir)</h2>
             <table>
-                <tr><th>Comunidade – 40%</th><td>Airdrops a pessoas reais, concursos e prémios. Libertada aos poucos a partir de uma carteira pública.</td></tr>
-                <tr><th>Pastelarias – 20%</th><td>Tesouraria do Passe NATA e das parcerias. Carteira pública, com os movimentos anunciados.</td></tr>
-                <tr><th>Liquidez – 15%</th><td>Só se antes houver uma comunidade real. Tokens LP bloqueados por pelo menos 12 meses.</td></tr>
+                <tr><th>Comunidade – 40%</th><td>Para pessoas reais, entregue através das pastelarias parceiras e de eventos. Libertada aos poucos a partir de uma carteira pública.</td></tr>
+                <tr><th>Pastelarias – 20%</th><td>NATA para as fornadas nas pastelarias parceiras. Carteira pública, com os movimentos anunciados.</td></tr>
                 <tr><th>Fundador – 15%</th><td>Bloqueado durante 12 meses e depois libertado ao longo de 24 meses, num serviço público de locks.</td></tr>
-                <tr><th>Reserva – 10%</th><td>Imprevistos e colaborações. Carteira pública.</td></tr>
+                <tr><th>Reserva – 25%</th><td>Ainda sem destino, nem sequer para uma futura venda. Carteira pública. Diremos para que serve antes de a usarmos.</td></tr>
             </table>
-            <p>Os endereços das carteiras e dos locks vão ser publicados no site assim que forem criados.</p>
+            <p>A divisão vai ser decidida e publicada antes de entregarmos o primeiro NATA, com os endereços das carteiras e dos locks.</p>
         </section>
 
         <section>
             <h2>6. Roadmap</h2>
-            <p>Por ordem e sem datas. Só anunciamos uma data quando a pudermos cumprir.</p>
+            <p>Por ordem e sem datas. Cada etapa só abre se a anterior resultar.</p>
             <ul>
-                <li><strong>Agora:</strong> nomeações de pastelarias, procura da primeira parceira e aconselhamento jurídico (MiCA, Lei 69/2025).</li>
-                <li><strong>A seguir:</strong> distribuição dos tokens, com a parte do fundador bloqueada, e piloto do Passe NATA com 1 pastelaria.</li>
-                <li><strong>Mais tarde:</strong> mais pastelarias, incluindo na diáspora, mapa mundial do pastel de nata, merchandising e colaborações.</li>
+                <li><strong>Agora:</strong> encontrar a primeira pastelaria, obter aconselhamento jurídico (MiCA, Lei 69/2025) e decidir a divisão dos tokens.</li>
+                <li><strong>O primeiro pastel:</strong> 1 pastelaria, 50 pessoas e 50 pastéis trocados por NATA.</li>
+                <li><strong>O cartão da casa:</strong> a mesma pastelaria durante 3 meses. Os clientes juntam NATA em cada visita e trocam-no por pastéis.</li>
+                <li><strong>A rota:</strong> 5 pastelarias, uma delas fora de Portugal. Junta-se NATA numa e come-se noutra.</li>
             </ul>
-            <p>A liquidez não é um objetivo em si. Só será considerada se houver uma comunidade real (cerca de 200 holders reais e 1 a 2 pastelarias ativas). Caso contrário, o projeto continua apenas como iniciativa cultural.</p>
+            <p>Se poucas pessoas fizerem a troca, ou se nenhuma pastelaria quiser continuar, dizemo-lo e paramos aí.</p>
+            <p>Hoje, o NATA não se compra nem se vende. Gostávamos que um dia isso fosse possível. É um sonho, não uma promessa: não há data nem garantia. Este plano não depende disso. Antes de qualquer venda, tratamos primeiro da parte legal e anunciamo-lo no site.</p>
         </section>
 
         <section>
@@ -96,15 +101,16 @@
                 <li><strong>Piping Coder</strong> – Dev Chef &amp; Smart Contract Baker</li>
                 <li><strong>Dona Bica</strong> – Community &amp; Memes Liaison</li>
             </ul>
-            <p>Como não mostramos caras, a confiança tem de vir do que qualquer pessoa pode verificar: código do contrato verificado, carteiras públicas, tokens do fundador bloqueados e um registo público de tudo o que fazemos.</p>
+            <p>Como não mostramos caras, a confiança tem de vir do que qualquer pessoa pode verificar: código do contrato verificado, carteiras públicas para a divisão, tokens do fundador bloqueados assim que a divisão estiver feita e um registo público de tudo o que fazemos.</p>
         </section>
 
         <section>
             <h2>8. Riscos</h2>
             <ul>
-                <li>O $NATA pode nunca vir a ter mercado nem valor monetário.</li>
-                <li>Se vier a existir, o preço pode ser muito volátil e chegar a zero.</li>
-                <li>As parcerias com pastelarias podem não se concretizar ou terminar.</li>
+                <li>Podemos não encontrar uma pastelaria, ou uma parceria pode terminar. Nesse caso, o NATA não se troca por nada.</li>
+                <li>O número de pastéis de cada fornada é limitado, e ter NATA não garante um.</li>
+                <li>A taxa pode mudar de uma fornada para outra.</li>
+                <li>O $NATA pode nunca vir a ter mercado nem valor monetário. Se o mercado vier a existir, o preço pode ser muito volátil e chegar a zero.</li>
                 <li>A regulação dos criptoativos (MiCA) pode limitar ou alterar o modelo.</li>
                 <li>Perder o acesso a uma carteira significa perder os tokens.</li>
             </ul>
